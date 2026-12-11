@@ -24,9 +24,10 @@ Click on any lecture below to view the PDF directly inside GitHub to use the bui
 * [L10: Scope and Persistence](docs/L10_Scope-and-Persistence.pdf)
 
 ### Unit 3: Advanced Concepts & Data Structures
-* [L11: Input and Output](docs/L11_Input-and-Output.pdf)
-* [L12: The Build Process](docs/L12_The-Build-Process.pdf)
-* [L13: Enums and Strings](docs/L13_Enums-and-Strings.pdf)
-* [L14: Complexity and Big-O](docs/L14_Complexity-and-Big-O.pdf)
-* [L15: Hashing and Hash Tables](docs/L15_Hashing-and-Hash-Tables.pdf)
+* [L11: Enumerated Types](docs/L11_Enumerated-Types.pdf)
+* [L12: Strings](docs/L12_Strings.pdf)
+* [L13: Input and Output](docs/L13_Input-and-Output.pdf)
+* [L14: The Build Process](docs/L14_The-Build-Process.pdf)
+* [L15: Complexity and Big-O](docs/L15_Complexity-and-Big-O.pdf)
+* [L16: Hashing and Hash Tables](docs/L16_Hashing-and-Hash-Tables.pdf)
 
